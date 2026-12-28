@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education & Certificates</title>
+    <link rel="stylesheet" href="educational.css">
+</head>
+<body>
+
+    <section class="education-section" id="education">
+        <div class="container">
+            <h2 class="section-title">मेरी शिक्षा (Education)</h2>
+            <p class="section-subtitle">मार्कशीट या सर्टिफिकेट देखने के लिए किसी भी कार्ड पर क्लिक करें</p>
+
+            <div class="edu-grid">
+                
+                <!-- 10th Section Card -->
+                <div class="edu-card" onclick="openPDF('pdfs/10th-marksheet.pdf', '10th Class Marksheet')">
+                    <div class="badge">High School</div>
+                    <div class="icon">📘</div>
+                    <h3>10th (Class X)</h3>
+                    <p class="board">BSEB Board</p>
+                    <p class="year">Passing Year: 2018</p>
+                    <button class="view-btn">📄 View 10th PDF</button>
+                </div>
+
+                <!-- 12th Section Card -->
+                <div class="edu-card" onclick="openPDF('pdfs/12th-marksheet.pdf', '12th Class Marksheet')">
+                    <div class="badge">Intermediate</div>
+                    <div class="icon">📗</div>
+                    <h3>12th (Class XII)</h3>
+                    <p class="board">Science</p>
+                    <p class="year">Passing Year: 2020</p>
+                    <button class="view-btn">📄 View 12th PDF</button>
+                </div>
+
+                <!-- Graduation Section Card -->
+                <div class="edu-card" onclick="openPDF('pdfs/graduation-degree.pdf', 'Graduation Degree / Marksheet')">
+                    <div class="badge">Bachelor's Degree</div>
+                    <div class="icon">🎓</div>
+                    <h3>Graduation (BCA)</h3>
+                    <p class="board">T.M Bhagalpur University</p>
+                    <p class="year">Passing Year: 2024</p>
+                    <button class="view-btn">📄 View Graduation PDF</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PDF Viewer Popup Modal -->
+    <div id="pdfModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Document Preview</h3>
+                <div class="modal-actions">
+                    <a id="newTabLink" href="#" target="_blank" class="open-tab-btn">↗ New Tab में खोलें</a>
+                    <span class="close-btn" onclick="closePDF()">&times;</span>
+                </div>
+            </div>
+            <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+        </div>
+    </div>
+
+    <script src="educational.js"></script>
+</body>
+</html>

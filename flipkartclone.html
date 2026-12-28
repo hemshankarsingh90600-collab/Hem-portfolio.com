@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Clone - HTML, CSS & JS</title>
+    <!-- CSS फाइल को जोड़ें -->
+    <link rel="stylesheet" href="flipkartclone.css">
+</head>
+<body>
+
+    <!-- हेडर / नेविगेशन बार -->
+    <div class="navbar">
+        <div class="logo" onclick="resetSearch()">
+            Flipkart <span>Explore Plus ✨</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search for products (e.g., iPhone, Shoes, TV)..." onkeyup="searchProducts()">
+            <button onclick="searchProducts()">Search</button>
+        </div>
+
+        <div class="cart-info">
+            <span id="cart-text">🛒 Cart (0) | ₹0</span>
+            <button class="clear-btn" onclick="clearCart()">Clear</button>
+        </div>
+    </div>
+
+    <!-- यहाँ JavaScript के ज़रिए प्रोडक्ट्स दिखेंगे -->
+    <div class="container" id="product-list"></div>
+
+    <!-- JavaScript फाइल को जोड़ें -->
+    <script src="flipkartclone.js"></script>
+</body>
+</html>

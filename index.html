@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hem Shankar Singh | Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="portpolio.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">Hem.Gen Ai</div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About & Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="icon-btn" title="Theme Badlein">☀️</button>
+            <button id="menu-toggle" class="icon-btn mobile-only" title="Menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Hi, I'm <span>Hem Shankar Singh</span></h1>
+        <h3 class="typing-line">I am a <span id="typing-text"></span></h3>
+        <p>MCA Student & Aspiring Frontend Developer. मैं आधुनिक, तेज़ और यूज़र-फ्रेंडली वेबसाइट्स डिज़ाइन और डेवलप करता हूँ।</p>
+        <a href="#projects" class="btn">Mere Projects Dekhein</a>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about">
+        <h2>About Me & Education</h2>
+        <div class="about-container">
+            <div class="card">
+                <h3>Who Am I?</h3>
+                <p>मेरा नाम हेम शंकर सिंह है। मैं एक उत्साही Frontend Developer हूँ और वर्तमान में वेब डेवलपमेंट की नई तकनीकों पर काम कर रहा हूँ। मुझे साफ़ कोड लिखना और आकर्षक UI बनाना पसंद है।</p>
+            </div>
+            <div class="card">
+                <a style="text-decoration: none;" href="educational.html"><h3 style="color: #0284c7;">Education</h3></a>
+                <p><strong>Master of Computer Applications (MCA)</strong><br>
+                वर्तमान में MCA 1st Year में अध्ययनरत। कंप्यूटर साइंस और वेब टेक्नोलॉजी में गहरी रुचि।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-badge">HTML5</div>
+            <div class="skill-badge">CSS3</div>
+            <div class="skill-badge">JavaScript (ES6+)</div>
+            <div class="skill-badge">Responsive Design</div>
+            <div class="skill-badge">Python</div>
+            <div class="skill-badge">Java & DSA</div>
+            <div class="skill-badge">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>1. Personal Portfolio Website</h3>
+                <p>HTML5, CSS3 और JavaScript का उपयोग करके बनाई गई एक पूरी तरह से रेस्पॉन्सिव और इंटरैक्टिव पोर्टफोलियो वेबसाइट।</p>
+            </div>
+            <div class="project-card">
+               <a style="text-decoration: none;" href="flipkartclone.html"><h3>2. E-Commerce UI Clone</h3></a>
+                <p>एक मॉडर्न शॉपिंग वेबसाइट का फ्रंटएंड लेआउट जिसमें प्रोडक्ट कार्ड्स और नेविगेशन बार शामिल हैं।</p>
+            </div>
+            <div class="project-card">
+                <a style="text-decoration: none;" href="landigpageclone.html"><h3>3. Landing Page Design</h3></a>
+                <p>किसी भी बिज़नेस या स्टार्टअप के लिए क्लीन और अट्रैक्टिव लैंडिंग पेज डिज़ाइन।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-box">
+            <p>मुझसे जुड़ने या किसी प्रोजेक्ट के लिए नीचे फॉर्म भरें:</p>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Aapka Naam" required>
+                <input type="email" id="email" placeholder="Aapki Email ID" required>
+                <textarea id="message" rows="4" placeholder="Aapka Message..." required></textarea>
+                <button type="submit" class="btn">Message Bhejein</button>
+            </form>
+            <p id="form-status" class="status-msg"></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Hem Shankar Singh. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript File Link -->
+    <script src="portpolio.js"></script>
+</body>
+</html>
